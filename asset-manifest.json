@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/TieTacToe/static/css/main.0b003c92.css",
+    "main.css": "/TieTacToe/static/css/main.67c7fc29.css",
     "main.js": "/TieTacToe/static/js/main.5d907d71.js",
     "static/js/453.5e6f9124.chunk.js": "/TieTacToe/static/js/453.5e6f9124.chunk.js",
     "static/media/circle.png": "/TieTacToe/static/media/circle.d02bd968853f5f238056.png",
     "index.html": "/TieTacToe/index.html",
-    "main.0b003c92.css.map": "/TieTacToe/static/css/main.0b003c92.css.map",
+    "main.67c7fc29.css.map": "/TieTacToe/static/css/main.67c7fc29.css.map",
     "main.5d907d71.js.map": "/TieTacToe/static/js/main.5d907d71.js.map",
     "453.5e6f9124.chunk.js.map": "/TieTacToe/static/js/453.5e6f9124.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.0b003c92.css",
+    "static/css/main.67c7fc29.css",
     "static/js/main.5d907d71.js"
   ]
 }
